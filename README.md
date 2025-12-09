@@ -1,2 +1,2 @@
-# CC105_FINALREQUIREMENT_LANTANO-GALVEZ
-This is or final requirement in CC105
+# SCHOOL_ATTENDANCE_LANTANO-GALVEZ
+This is our final requirement in CC105
